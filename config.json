@@ -1,0 +1,8 @@
+{
+    "initial_balance": 10000.0,
+    "api_key": "YOUR_KEY",
+    "api_secret": "YOUR_SECRET",
+    "asset": "BTC/USDT",
+    "leverage": 1,
+    "risk": 0.1
+}
